@@ -6,10 +6,10 @@
   * please
   * select
 * __Branches:__
-  * [cigui](cigui branch)
-  * event
-  * map
-  * picture
-  * sprite
-  * text
-  * [window](window branch)
+  * [X][cigui](cigui branch)
+  * []event
+  * []map
+  * []picture
+  * []sprite
+  * []text
+  * [][window](window branch)
