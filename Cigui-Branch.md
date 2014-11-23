@@ -1,4 +1,3 @@
-#Cigui Branch
 Add 'cigui' and one of command (see below) in $do to process.
 ##Contents:
 * [start](#start)
