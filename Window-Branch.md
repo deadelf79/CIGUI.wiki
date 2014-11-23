@@ -10,4 +10,5 @@ __Examples:__
 * `create window`
 * `create window at x=INT,y=INT`
 * `create window with width=INT, height=INT`
+
 _Last_ return result after window inspect (uses Kernel.inspect)
