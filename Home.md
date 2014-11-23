@@ -1,4 +1,4 @@
-Ниже вы можете увидеть список как общих команд Cigui, так и [ветвей](What is brach-comand).
+Ниже вы можете увидеть список как общих команд Cigui, так и [ветвей](What is branch-comand).
 
 ##Commands:
 * __Common:__
