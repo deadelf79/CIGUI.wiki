@@ -1,16 +1,15 @@
 Welcome to the CIGUI wiki!
 
-
-Commands:
-* Common:
+##Commands:
+* __Common:__
   * last
   * please
   * select
-* Branches:
+* __Branches:__
   * [cigui](cigui branch)
   * event
   * map
   * picture
   * sprite
   * text
-  * window
+  * [window](window branch)
