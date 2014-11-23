@@ -1,4 +1,4 @@
-Welcome to the CIGUI wiki!
+Ниже вы можете увидеть список как общих команд Cigui, так и [ветвей](What is brach-comand).
 
 ##Commands:
 * __Common:__
