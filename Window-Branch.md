@@ -11,7 +11,7 @@ __Examples:__
 * `create window at x=INT,y=INT`
 * `create window with width=INT, height=INT`
 
-_Last_ return result after window inspect (uses Kernel.inspect)
+_Last_ return result of window inspection (uses Kernel.inspect)
 
 ##Dispose
 Disposes selected window (use _last_ for last used window
@@ -28,3 +28,9 @@ _Last_ return `CIGUI dispose window`
 
 ##Move
 Moves window to new position.
+
+__Examples:__
+* `select window labeled as STR
+move this to x=200,y=300,speed=4`
+
+_Last_ return result of window inspection (uses Kernel.inspect)
