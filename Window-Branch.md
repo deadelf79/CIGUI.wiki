@@ -24,7 +24,7 @@ __Examples:__
 * `select window index INT
 dispose this`
 
-_Last_ return `CIGUI dispose window`
+_Last_ return `CIGUI disposed window`
 
 ##Move
 Moves window to new position.
