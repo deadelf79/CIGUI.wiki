@@ -16,10 +16,10 @@
   
 ##Development TODO-list
 __Порядок разработки:__
-[X] cigui
-[] window
-[] sprite
-[] picture
-[] text
-[] event
-[] map
+* cigui - complete!
+* window - progress...
+* sprite
+* picture
+* text
+* event
+* map
