@@ -13,3 +13,13 @@
   * sprite
   * text
   * [window](window branch)
+  
+##Development TODO-list
+__Порядок разработки:__
+[X] cigui
+[] window
+[] sprite
+[] picture
+[] text
+[] event
+[] map

@@ -34,3 +34,11 @@ __Examples:__
 move this to x=200,y=300,speed=4`
 
 _Last_ return result of window inspection (uses Kernel.inspect)
+
+##Set
+Most usable to quickly set parameters.
+
+__Examples:__
+* `last set x=100`
+* `last set y=200`
+* `last set back opacity=56`
